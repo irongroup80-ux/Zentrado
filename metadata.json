@@ -1,0 +1,6 @@
+{
+  "name": "ZENTRADO",
+  "description": "ZENTRADO — Buy Smart. Sell Better. International luxury marketplace, configurable plans, automated accounting, and verified commerce platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
